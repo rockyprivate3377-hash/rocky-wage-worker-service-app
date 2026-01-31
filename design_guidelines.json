@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "name": "Omerga Digital",
+    "tone": "Energetic, Reliable, Hyper-Local, Efficient",
+    "audience": "Local residents in Omerga seeking quick service solutions",
+    "design_philosophy": "Mobile-First Utility. Big buttons, clear text, zero clutter. Speed over style."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "scale": {
+      "h1": "text-3xl font-bold tracking-tight",
+      "h2": "text-2xl font-semibold tracking-tight",
+      "h3": "text-xl font-semibold",
+      "body_lg": "text-lg leading-relaxed",
+      "body": "text-base leading-normal",
+      "caption": "text-sm text-muted-foreground"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Energetic Orange",
+        "hex": "#F97316",
+        "tailwind": "orange-500",
+        "usage": "Primary CTAs, Highlights, Active States"
+      },
+      "secondary": {
+        "name": "Trust Blue",
+        "hex": "#0EA5E9",
+        "tailwind": "sky-500",
+        "usage": "Verification badges, Info links, Secondary buttons"
+      },
+      "background": {
+        "main": "#F8FAFC",
+        "tailwind": "slate-50",
+        "usage": "App background (keeps cards popping)"
+      },
+      "surface": {
+        "main": "#FFFFFF",
+        "tailwind": "white",
+        "usage": "Cards, Bottom Sheets, Headers"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "tailwind": "slate-900",
+        "secondary": "#64748B",
+        "tailwind": "slate-500"
+      },
+      "success": {
+        "hex": "#22C55E",
+        "tailwind": "green-500",
+        "usage": "WhatsApp Button, Verified Badge"
+      }
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-r from-orange-500 to-orange-600",
+      "subtle": "bg-gradient-to-b from-slate-50 to-slate-100"
+    }
+  },
+  "layout_system": {
+    "spacing": {
+      "container_padding": "p-4 md:p-6",
+      "section_gap": "gap-6",
+      "item_gap": "gap-3"
+    },
+    "grid_strategies": {
+      "categories_mobile": "grid-cols-2 gap-3",
+      "categories_desktop": "md:grid-cols-4 lg:grid-cols-6",
+      "worker_list": "flex flex-col gap-3"
+    },
+    "containers": {
+      "main_wrapper": "max-w-md mx-auto min-h-screen bg-slate-50 shadow-2xl overflow-hidden relative",
+      "card_base": "bg-white rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-all duration-200"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-orange-500 hover:bg-orange-600 text-white font-bold rounded-full shadow-lg shadow-orange-500/20 active:scale-95 transition-transform",
+      "secondary": "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 font-medium rounded-full",
+      "whatsapp": "bg-[#25D366] hover:bg-[#128C7E] text-white font-bold rounded-full flex items-center justify-center gap-2 shadow-lg shadow-green-500/20",
+      "call": "bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-full flex items-center justify-center gap-2"
+    },
+    "cards": {
+      "category": "flex flex-col items-center justify-center p-6 gap-3 text-center aspect-square hover:border-orange-200 hover:bg-orange-50/50 group cursor-pointer",
+      "worker": "flex flex-row items-center p-4 gap-4"
+    },
+    "inputs": {
+      "search": "h-12 rounded-full border-slate-200 bg-white pl-11 pr-4 shadow-sm focus:ring-2 focus:ring-orange-500 focus:border-transparent"
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 2px, rounded caps",
+      "mapping": {
+        "Plumber": "Wrench",
+        "Electrician": "Zap",
+        "Carpenter": "Hammer",
+        "Painter": "PaintRoller",
+        "Beauty": "Scissors",
+        "Tech Repair": "Smartphone",
+        "Verified": "BadgeCheck",
+        "Location": "MapPin",
+        "Star": "Star",
+        "Phone": "Phone",
+        "Chat": "MessageCircle"
+      }
+    },
+    "images": {
+      "worker_placeholders": [
+        "https://images.unsplash.com/photo-1699860777054-13e8d1d6245a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1671450960874-0903baf942c5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1631513497648-a79a6d32ed9e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1631513497662-ea3733fda344?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "hero_bg": "https://images.unsplash.com/photo-1662845851419-9b727124f29c?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-out",
+    "hover_effects": "hover:-translate-y-1",
+    "active_effects": "active:scale-95",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-300"
+  },
+  "accessibility": {
+    "contrast": "Ensure all text on orange backgrounds is White. Text on white backgrounds must be Slate-600 or darker.",
+    "touch_targets": "All interactive elements must be at least 44x44px.",
+    "labels": "All icon-only buttons must have aria-label."
+  },
+  "instructions_to_main_agent": [
+    "1. CLEANUP: Remove all default React logos and CSS from App.css. Reset to a clean slate.",
+    "2. ROUTING: Use 'react-router-dom' for navigation (Home -> WorkerList -> WorkerDetail).",
+    "3. DATA: Create a 'mockData.js' file first to simulate the Database response. Do not hardcode data in components.",
+    "4. ICONS: Use 'lucide-react' for all icons. Do not use emojis.",
+    "5. MOBILE WRAPPER: Since this is a mobile-first app, wrap the entire application in a centered container with 'max-w-md' on desktop to simulate a mobile screen, or make it fully responsive 100% width if preferred. Recommendation: 'max-w-md mx-auto shadow-2xl min-h-screen' for the best 'App' feel on desktop browsers.",
+    "6. HEADER: Make the header sticky 'sticky top-0 z-50 bg-white/80 backdrop-blur-md'.",
+    "7. TESTIDS: Add data-testid to all buttons and inputs (e.g., 'search-input', 'category-card-plumber')."
+  ],
+  "universal_guidelines": {
+    "do_not_use": ["Gradients for text", "Default blue links", "Times New Roman", "Alerts for everything"],
+    "must_use": ["Rounded-xl or Rounded-2xl for cards", "Flexbox/Grid for layout", "Lucide Icons"]
+  }
+}
